@@ -1,0 +1,2 @@
+# Keep DBC bytes as generated (Windows-1252, LF): no line-ending conversion
+*.dbc -text
